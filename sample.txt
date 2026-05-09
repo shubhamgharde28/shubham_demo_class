@@ -1,0 +1,2 @@
+{'emp_id': 101, 'emp_name': 'ergeg', 'emp_salary': 165161.0, 'emp_role': 'ergr', 'emp_dept': 'ergrg'}
+{'emp_id': 102, 'emp_name': 'regreg', 'emp_salary': 1616.0, 'emp_role': 'grr', 'emp_dept': 'gre'}
